@@ -1,0 +1,63 @@
+# CONTRIBUTING.md
+
+*College Notebook 📓 — private, single-user. You are the only contributor, so "contributing" just means keeping the notebook useful to Future You.*
+
+## 🎯 Ground Rules
+
+1. **Messy is fine.** Capture the thought now, polish never (or later).
+2. **One idea per heading.** Summaries and NotebookLM stay clean this way.
+3. **Date every entry.** Format: `## YYYY-MM-DD — Topic`.
+4. **Never delete old notes.** Cross them out (`~~text~~`) or add an update note instead. Half-wrong ideas are part of the record.
+5. **Commit small and often.** One note = one commit is a good rhythm.
+
+## 📁 Where Things Go
+
+
+| Folder        | Put it here if it's...                                                        |
+| ------------- | ----------------------------------------------------------------------------- |
+| `literature/` | Close readings, character notes, essay sparks, quotes worth keeping           |
+| `math/`       | Problem sets, worked solutions, formulas, "why does this work?" digressions   |
+| `writing/`    | Drafts, prompts, story ideas, snippets that might become something bigger     |
+| `chemistry/`  | Reaction mechanisms, lab observations, periodic table trivia, study summaries |
+
+
+- Each folder has a `notes.md` — append there for small thoughts.
+- Start a **new file** only for big topics that will grow (e.g. `literature/hamlet-act-3.md`).
+- Class handouts, slides, and scans go in the subject folder with a dated name: `2026-12-21-lecture-kinetics.pdf`.
+
+## ✍️ Note Format
+
+```md
+## 2026-12-21 — Topic Name
+
+The idea, in whatever state it's in.
+
+**Why it matters:** optional line.
+**Follow up:** optional line.
+```
+
+- Keep headings short and searchable.
+- Quotes get attribution and page numbers when you have them.
+- Math: write the worked steps, not just the answer.
+
+## 📤 Class Documents
+
+- Drop PDFs, slides, and problem sheets straight into the matching subject folder.
+- Name files by date + content: `2026-12-21-chem-lab-5.pdf`.
+- If a document deserves notes, add a short entry in that folder's `notes.md` linking to it.
+- Personal documents only — no copyrighted material beyond what you're licensed to keep for study.
+
+## 🧠 NotebookLM Hygiene
+
+- One idea per heading, always.
+- Use plain descriptive headings ("Titration curves", not "ugh chem again").
+- Mark drafts clearly (`**DRAFT**`) so generated study guides flag them.
+
+## 🔁 Review Ritual (optional)
+
+- **Weekly:** skim each `notes.md`, tag one thing worth expanding.
+- **Before exams:** generate a NotebookLM study guide from the latest notes.
+
+---
+
+*MIT licensed like the rest of the notebook. Ideas are free to be reused, remixed, and studied from.*
